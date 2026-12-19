@@ -14,7 +14,7 @@ docker run --rm -v "$PWD":/src ghcr.io/nwnuyhs/rattle rattle-run hello.rs
 
 | Tag | Size | What it does |
 |---|---|---|
-| `latest`, `slim`, `3237c1496` | ~200 MB | Compiler + prebuilt standard library. `rattle-run` builds without proofs (`--unproved`), in about 0.1 s for a small program |
+| `latest`, `slim`, `3237c1496` | ~90 MB | Compiler + prebuilt standard library. `rattle-run` builds without proofs (`--unproved`), in about 0.1 s for a small program |
 | `full`, `3237c1496-full` | ~4 GB | The whole toolchain, so `rattle-run --proved` checks proofs too |
 
 ## Use it
@@ -80,7 +80,7 @@ docker run --rm -v "$PWD":/src ghcr.io/nwnuyhs/rattle rattle-run hello.rs
 
 | 标签 | 大小 | 用途 |
 |---|---|---|
-| `latest`、`slim` | 约 200 MB | 编译器 + 预编译标准库，`rattle-run` 不做证明的快速编译，小程序约 0.1 秒 |
+| `latest`、`slim` | 约 90 MB | 编译器 + 预编译标准库，`rattle-run` 不做证明的快速编译，小程序约 0.1 秒 |
 | `full` | 约 4 GB | 完整工具链，支持 `rattle-run --proved` 检查证明 |
 
 常用命令：
